@@ -1,0 +1,5 @@
+{
+  "name": "JLPT 日语词汇学习",
+  "description": "一个高性能的日语词汇学习应用，包含 JLPT N1-N5 级别的数千个单词，支持随机打乱、搜索和闪卡模式。",
+  "requestFramePermissions": []
+}
